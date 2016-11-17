@@ -13,6 +13,6 @@ To invite your new bot to your server, you need to use a authentication URL:
 Authorize your bot and you will see it in your server now.
 
 ## Running your bot
-The first time you run ´´nabbot.py´´, you will be asked for a token, here's where you will use the token given on the create application page.
+The first time you run ``nabbot.py``, you will be asked for a token, here's where you will use the token given on the create application page.
 
 Congratulations! You have your own bot running!
