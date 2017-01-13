@@ -7,7 +7,7 @@ Once it has been created, you need to create a **Bot User** and you're done, you
 
 ## Inviting your bot to your server
 To invite your new bot to your server, you need to use a authentication URL:  
-<https://discordapp.com/oauth2/authorize?client_id=CLIENT_ID_HERE&scope=bot&permissions=191488>  
+<https://discordapp.com/oauth2/authorize?client_id=CLIENT_ID_HERE&scope=bot&permissions=257088>  
 *Replace CLIENT_ID_HERE with your bot's* **Client ID***.*
 
 Authorize your bot and you will see it in your server now.
