@@ -13,16 +13,15 @@ If the character found is registered to a discord user, it will show the owner o
 Both cases can match simultaneously.
 
 #### Examples:
->/whois Galarzaa Fidera  
->**Galarzaa Fidera** is a character of **@Galarzaa**.  
->**Galarzaa Fidera** is a level 186 __Royal Paladin__. He resides in __Roshamuul__ in the world __Fidera__.  
->He is __Leader__ of the **Redd Alliance**.  
+**/whois Galarzaa Fidera**
+
+![image](https://cloud.githubusercontent.com/assets/12865379/25361922/c9350c2e-2905-11e7-961b-0773c5f8ac61.png)
 
 In this case, it matched *Galarzaa Fidera* to a character, and that character is registered to user @Galarzaa
 
->/whois Galarzaa  
->**@Galarzaa**'s characters are: Galarzaa Fidera (Lvl 186 RP), Galarzaa The Druid (Lvl 101 ED), Galarzaa Redd (Lvl 26 EK) and Galarzaa Deathbringer (Lvl 10 S).  
->The character **Galarzaa** is a level 25 __Knight__. He resides in __Venore__ in the world __Calmera__.
+**/whois Galarzaa**
+
+![image](https://cloud.githubusercontent.com/assets/12865379/25361940/e38ee77a-2905-11e7-810a-1e0060681fc5.png)
 
 In this case, Galarzaa matches the discord user @Galarzaa, so a list of his registered characters is displayed. However, it also matches the character *Galarzaa* which may not be necessarily related to the user.
 
@@ -34,19 +33,9 @@ In this case, Galarzaa matches the discord user @Galarzaa, so a list of his regi
 Shows who's currently online in a guild.
 
 #### Example:
->/guild Wanted  
->There are 9 players online in **Wanted**:  
->__Commander__  
->    Amylee Lynn (*Perigo*) -- 637 EK  
->    Jussandro (*Lindao*) -- 654 EK  
->    Kragon (*Fake*) -- 522 EK  
->    Poszukiwanyz (*Nuncafoi quinhentos*) -- 495 ED  
->__Reason__  
->    Dhanaro Eirax (*Jusz*) -- 616 ED  
->    Freeze Dead -- 571 MS  
->    Insane Desire -- 500 ED  
->    Matshow -- 424 RP  
->    Vinced -- 472 ED  
+/guild Wanted  
+
+![image](https://cloud.githubusercontent.com/assets/12865379/25362039/67f733e6-2906-11e7-9977-ce6ec14df5e8.png)
 
 ---
 
