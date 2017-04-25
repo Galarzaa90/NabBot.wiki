@@ -33,7 +33,7 @@ In this case, Galarzaa matches the discord user @Galarzaa, so a list of his regi
 Shows who's currently online in a guild.
 
 #### Example:
-/guild Wanted  
+/guild Redd Alliance
 
 ![image](https://cloud.githubusercontent.com/assets/12865379/25362039/67f733e6-2906-11e7-9977-ce6ec14df5e8.png)
 
