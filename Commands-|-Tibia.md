@@ -1,4 +1,3 @@
-# Tibia commands
 ## /whois [*playerName/discordUser*]
 *Other aliases: /check, /player, /checkplayer, /char, /character*
 
@@ -136,6 +135,36 @@ Replies with the hitpoints, mana, capacity, total experience and experience to n
 	
 /stats Galarzaa Fidera  
 ![image](https://cloud.githubusercontent.com/assets/12865379/25456342/7813c88e-2a87-11e7-8e8b-b22be04c9efb.png)
+
+
+## /find vocation,charname/vocation,level/vocation,minlevel,maxlevel
+*Other aliases: /findteam, /whereteam, /searchteam, /search*
+
+This commands finds registered characters with the desired vocation and in the desired level. There's three ways to use the command. The results show the name, vocation and level of each character, along with the username of the owner. A 🔹 next to a name indicates the character is currently online. Full vocation names and abbreviations are allowed.
+
+**/find vocation,charname**  
+Lists all characters of said vocation that are in share range with the character matching the name used.
+
+#### Example:
+/find ek,Pepyto  
+![image](https://cloud.githubusercontent.com/assets/12865379/25460463/77c59ebe-2a98-11e7-9756-6d783888bc56.png)
+
+**/find vocation,level**
+
+Lists all characters of said vocation that can share with someone of said level.
+
+
+#### Example:
+/find sorcerer,120  
+![image](https://cloud.githubusercontent.com/assets/12865379/25460511/b1030f4a-2a98-11e7-8238-911be2635f09.png)
+
+**/find vocation,minlevel,maxlevel**
+
+Lists all characters of said vocation with a level between the specified levels.
+
+#### Example:
+/find pally,220,260  
+![image](https://cloud.githubusercontent.com/assets/12865379/25460573/1e94e7b8-2a99-11e7-85f8-9b5068d81093.png)
 
 ---
 
