@@ -12,6 +12,8 @@ If the character found is registered to a discord user, it will show the owner o
 
 Both cases can match simultaneously.
 
+It also shows the character's corresponding highscore positions, however, this is only available for registered characters.
+
 #### Examples:
 **/whois Galarzaa Fidera**
 
@@ -30,7 +32,7 @@ In this case, Galarzaa matches the discord user @Galarzaa, so a list of his regi
 ## /guild *guildname*
 *Other aliases: /guildcheck, /checkguild*
 
-Shows who's currently online in a guild.
+Shows who's currently online in a guild. It also shows if the guild owns a guildhouse.
 
 #### Example:
 /guild Redd Alliance
@@ -45,55 +47,59 @@ Shows who's currently online in a guild.
 Shows the party experience share for a determined level. If a name is used as parameter, it retrieves the player's level and it uses that for the calculation.
 
 #### Example:
->/share 134  
->A level 197 can share experience with levels **131** to **295**.
+/share 300  
+![image](https://cloud.githubusercontent.com/assets/12865379/25453759/042b2ee2-2a7f-11e7-8cdc-04677b62af42.png)
 
->/share Galarzaa Fidera<br>
->**Galarzaa Fidera** (194) can share experience with levels **129** to **291**.
+/share Galarzaa Fidera  
+![image](https://cloud.githubusercontent.com/assets/12865379/25453790/19b6d982-2a7f-11e7-9180-dc8ecbee00e9.png)
 
 ---
 
 ## /itemprice *name*
 *Other aliases: /checkprice, /item*
 
-Shows the in-game look text of the item and a list of NPCs that buy and/or sell the item (only the best price is considered). If the list is too long and the command is on a server chat, it will reply with a summary of the npcs and send a private message to the user with the full list. If the command is used on a private message, the bot will always give the full list. When listing Rashid, it will display the current city he's in.
+Shows the in-game look text of an item, a list of NPCs taht buy and/or sell it (only the best price is considered) and list of monsters that drop it with their approximate chance percentages. The embedded message's sidebar color shows if a major loot NPC buys it can be noticed at quick glance. Yellow for Rashid, Blue and Green for Djinns, and Purple for gems. When listing Rashid, it will show the city Rashid's currently in.
+
+The answer given may be shortened to avoid spam in chats. For longer replies, the command must be used in the ask channel or via private message.
 
 #### Example:
->/item scarab shield  
->You see a scarab shield (Def:25). It weighs 47.00 oz.  
->**Scarab Shield** can't be bought from NPCs.  
->**Scarab Shield** can be sold for 2,000 gold coins to:  
->**Rashid** in *Liberty Bay*  
+/item dragon scale mail  
+![image](https://cloud.githubusercontent.com/assets/12865379/25454236/9ac8d5d8-2a80-11e7-8e2e-372e8cbe6e57.png)
 
->/item spike sword  
->You see a spike sword (Atk:24, Def:21 +2). It weighs 50.00 oz. It can be enchanted with an element.  
->**Spike Sword** can be bought for 8,000 gold coins from:  
->    Flint in Rathleton  
->    Morpel in Yalahar  
->    Ulrik in Thais  
->    *And 18 others.*  
->**Spike Sword** can be sold for 1,000 gold coins to:  
->    Nah'Bob in Blue Djinn's Fortress  
->The list of NPCs was too long, so I PM'd you an extended version.
+**When used on the ask-channel or private message**  
+/item dragon scale mail  
+![image](https://cloud.githubusercontent.com/assets/12865379/25454012/eaad2910-2a7f-11e7-82f2-3968a2b51f71.png)
 
 ---
 
 ## /deaths [*player*]
 *Other aliases: /deathlist, /death*
 
-If a player is specified, it displays a list of that player's recent deaths. If no player is specified, it will show the recent deaths of all players registered in the database.
+If a player is specified, it displays a list of that player's recent deaths. If no player is specified, it will show the recent deaths of all players registered in the database. The number of entries shown per page is higher in ask channel and private channels.
 
 #### Example:
->/deaths Galarzaa Fidera  
->Galarzaa Fidera recent deaths:  
->    Died at level *193* by a lizard high guard - *2 days ago*  
+/deaths Dozzle  
+![image](https://cloud.githubusercontent.com/assets/12865379/25454591/daf3047a-2a81-11e7-97c7-c8c160fc2b9d.png)
 
->/deaths  
->Latest deaths:  
->    Aeon on Fidera (**@Aeon**) - Died at level **117** by a vile grandmaster - *5 minutes ago*  
->    Adollo The Sorc (**@AdolloBAXWARsago**) - Died at level **74** by a hero - *22 hours ago*  
->    Joey Bandalo (**@joeybandalo**) - Died at level **161** by a hero - *1 day ago*  
->    Donna Marocas (**@Pepyto**) - Died at level **64** by an ice golem - *1 day ago*
+/deaths  
+![image](https://cloud.githubusercontent.com/assets/12865379/25454641/12eeba9a-2a82-11e7-8338-6a58d923b6c5.png)
+
+### Subcommand: /deaths monster [*name*]
+*Other aliases: /deaths mob, /deaths killer*
+
+Shows recent deaths by a specific monster or killer.
+
+#### Example:
+/deaths mob Lloyd  
+![image](https://cloud.githubusercontent.com/assets/12865379/25454867/b690f1fe-2a82-11e7-8273-3d3aff9bbd16.png)
+
+### Subcommand: /deaths user [*name*]
+
+Shows recent deaths by all characters registered to a user.
+
+#### Example:
+/deaths user Dozzle  
+![image](https://cloud.githubusercontent.com/assets/12865379/25455263/fd89616c-2a83-11e7-8aee-510e74a4f9d8.png)
 
 ---
 
