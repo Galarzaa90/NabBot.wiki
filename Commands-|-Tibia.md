@@ -195,12 +195,12 @@ Replies with information on a certain spell like level, vocation(s) required, le
 
 ---
 
-## /monster *name**
+## /monster name
 *Other aliases: /mob, /creature, /mon*
 
 Displays information about a specific creature.
 
-#### Example:
+#### Example:  
 /monster Demon **On a regular channel**  
 ![image](https://cloud.githubusercontent.com/assets/12865379/25457099/f1d97b62-2a89-11e7-992d-7115e3f0d7a0.png)
 
@@ -229,6 +229,7 @@ Shows information about an achievement. Spoiler info is shown only on ask channe
 #### Example:
 /achievement demonic barkeeper  
 ![image](https://cloud.githubusercontent.com/assets/12865379/25457881/a50d2920-2a8c-11e7-8704-968808abdd14.png)
+
 ----
 
 ## /time
