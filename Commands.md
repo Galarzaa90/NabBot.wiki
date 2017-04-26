@@ -4,6 +4,8 @@ By default, the command prefix is `/`, this can be changed in the main file by c
 
 Commands can be used on any channel where the bot can read and write. Some commands may require extra permissions such as `Embed Links` or `Attach Files`, or might not be allowed in private messages. Some commands can show longer responses if used in `ask-channel` (by default, #ask-nabbot).
 
+For descriptions of each command check the different commands sections in the sidebar.
+
 ## Paginator
 
 Some commands responses feature a *paginator* ([based on Rapptz' paginator class](https://github.com/Rapptz/RoboDanny/blob/master/cogs/utils/paginator.py)). These can be easily spotted by the reactions automatically added to the reply (◀️▶️⏹️). These reactions act as buttons, letting you scroll through the results.
