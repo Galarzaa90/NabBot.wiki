@@ -93,7 +93,7 @@ Shows recent deaths by a specific monster or killer.
 /deaths mob Lloyd  
 ![image](https://cloud.githubusercontent.com/assets/12865379/25454867/b690f1fe-2a82-11e7-8273-3d3aff9bbd16.png)
 
-### Subcommand: /deaths user [*name*]
+### Subcommand: /deaths user *name*
 
 Shows recent deaths by all characters registered to a user.
 
@@ -106,48 +106,36 @@ Shows recent deaths by all characters registered to a user.
 ## /levels [*player*]
 *Other aliases: /levelups, /lvl, /level, /lvls*
 
-If a player is specified, it displays a list of the player's recent level ups. If no player is specified, it will show the recent level ups of all players registered in the database.
+If a player is specified, it displays a list of the player's recent level ups. If no player is specified, it will show the recent level ups of all players registered in the database. 
 
 #### Example:
->/levels Galarzaa Fidera  
->**Galarzaa Fidera** latest level ups:  
->    Level **194** - *23 hours ago*  
->    Level **193** - *6 days ago*  
->    Level **192** - *8 days ago*  
->    Level **191** - *8 days ago*  
+/levels Nezune  
+![image](https://cloud.githubusercontent.com/assets/12865379/25455727/b33c45c8-2a85-11e7-8761-04e1752f6377.png)
 
->/levels  
->Latest level ups:  
->    Level **69** - Travok Helljaw (**@pfoote**) - *2 hours ago*  
->    Level **35** - Wild Majinbuzz (**@MajinBuzz**) - *3 hours ago*  
->    Level **149** - Repimboca da Parafuzeta (**@Bicho Doente**) - *3 hours ago*  
->    Level **224** - Gixys (**@Gixys**) - 4 hours ago  
->    Level **228** - Perplexed Penguin (**@Penguin**) - *4 hours ago*  
+
+/levels  
+![image](https://cloud.githubusercontent.com/assets/12865379/25455708/a94045c4-2a85-11e7-81c2-295273c4b6ed.png)
+
+### Subcommand: /levels user *name*
+
+Shows recent levels by all characters registered to a user.
+
+#### Example:
+/levels user Dozzle  
+![image](https://cloud.githubusercontent.com/assets/12865379/25456010/86f80f64-2a86-11e7-9337-9258eb77e80d.png)
 
 ---
 
-## /stats [*level,vocation*]/[*charactername*]
+## /stats *level,vocation*/*charactername*
 
-Replies with the hitpoints, mana and capacity of a character with that level and vocation, or if a character's name was entered, it replies with it's stats.
+Replies with the hitpoints, mana, capacity, total experience and experience to next level (at 0% progress) of a character with that level and vocation, or if a character's name was entered, it replies with its stats.
 
 #### Example
->/stats 50,ek  
->A level 50 knight has:  
->    815 HP  
->    300 MP  
->    1,520 Capacity  
+/stats 543,elder druid  
+![image](https://cloud.githubusercontent.com/assets/12865379/25456403/b1c0814e-2a87-11e7-8925-acbd824bde67.png)
 	
->/stats Galarzaa Fidera  
-> Galarzaa Fidera is a level 213 royal paladin, he has:  
->    2,235 HP  
->    3,165 MP  
->    4,570 Capacity  
-
->/stats mage,400  
-A level 400 mage has:  
-    2,145 HP  
-    11,850 MP  
-    4,390 Capacity  
+/stats Galarzaa Fidera  
+![image](https://cloud.githubusercontent.com/assets/12865379/25456342/7813c88e-2a87-11e7-8e8b-b22be04c9efb.png)
 
 ---
 
@@ -157,30 +145,68 @@ A level 400 mage has:
 Replies with the cost of blessings for that level. For players over level 100, it will also display the cost of the Blessing of the Inquisition.
 
 #### Example:
->/bless 110  
->At that level, you will pay **18,000** gold coins per blessing for a total of **90,000** gold coins.  
->Blessing of the Inquisition costs **99,000** gold coins.  
+/bless 110  
+![image](https://cloud.githubusercontent.com/assets/12865379/25456656/60a99376-2a88-11e7-8dff-0c915253b01a.png)
 
->/bless 90  
->At that level, you will pay 14,000 gold coins per blessing for a total of 70,000 gold coins.  
+/bless 90  
+![image](https://cloud.githubusercontent.com/assets/12865379/25456667/65555360-2a88-11e7-9ff7-9e82c12a3958.png)
 
 ---
 
 ## /spell *name/words*
 
-Replies with information on a certain spell.
+Replies with information on a certain spell like level, vocation(s) required, level required, cost and NPCs that sell it. Information given is shorter unless it's used in the ask channel or private messages.
+
+#### Example:
+/spell ice strike  
+![image](https://cloud.githubusercontent.com/assets/12865379/25456795/ccb9e534-2a88-11e7-9cf2-d49c77648137.png)
+
+/spell exevo gran mas vis  
+![image](https://cloud.githubusercontent.com/assets/12865379/25457018/a098ecce-2a89-11e7-85da-0ef2c64ef9ff.png)
 
 ---
+
+## /monster *name**
+*Other aliases: /mob, /creature, /mon*
+
+Displays information about a specific creature.
+
+#### Example:
+/monster Demon **On a regular channel**  
+![image](https://cloud.githubusercontent.com/assets/12865379/25457099/f1d97b62-2a89-11e7-992d-7115e3f0d7a0.png)
+
+/monster Demon **On an ask channel or private message**  
+![image](https://cloud.githubusercontent.com/assets/12865379/25457180/30f37aa0-2a8a-11e7-8d56-7000167a29bc.png)  
+(*The bottom of the image has been cropped*)
+
+----
+
+## /house *name**
+*Other aliases: /houses, /guildhall, /gh*
+
+Displays information about a house, including a picture of the a section of the map where it is located. It shows the current status of the house in the world the current discord server is tracking.
+
+#### Example:
+/house raven corner 2  
+![image](https://cloud.githubusercontent.com/assets/12865379/25457099/f1d97b62-2a89-11e7-992d-7115e3f0d7a0.png)
+
+----
+
+## /achievements
+*Other aliases: /achiev*
+
+Shows information about an achievement. Spoiler info is shown only on ask channels or private messages.
+
+#### Example:
+/achievement demonic barkeeper  
+![image](https://cloud.githubusercontent.com/assets/12865379/25457881/a50d2920-2a8c-11e7-8704-968808abdd14.png)
+----
 
 ## /time
 *Other aliases: /serversave, /ss*
 
 Displays the time in CipSoft's (CET/CEST), Brazil's and Mexico's timezones, the time until server save and Rashid's current city.
 
-### Example:
->/time  
->It's currently **02:24** in Tibia's servers.  
->**21:24** in Brazil (Brasilia).  
->**17:24** in Mexico (Sonora).  
->Server save is in 7 hours and 35 minutes.  
->Rashid is in **Ankrahmun** today.
+#### Example:
+/time  
+![image](https://cloud.githubusercontent.com/assets/12865379/25457387/f4874a3c-2a8a-11e7-8e25-98203135c530.png)
