@@ -1,6 +1,6 @@
-Note that command parameters surrounded by `[ ]` are optional.
+Command parameters are shown in italics, optional parameters are surrounded with `[ ]`
 
-## /whois [*playerName/discordUser*]
+## /whois *playerName/discordUser*
 *Other aliases: /check, /player, /checkplayer, /char, /character*
 
 This commands has 2 functions:
@@ -79,10 +79,10 @@ The answer given may be shortened to avoid spam in chats. For longer replies, th
 If a player is specified, it displays a list of that player's recent deaths. If no player is specified, it will show the recent deaths of all players registered in the database. The number of entries shown per page is higher in ask channel and private channels.
 
 #### Example:
-/deaths Dozzle  
+**/deaths Dozzle**  
 ![image](https://cloud.githubusercontent.com/assets/12865379/25454591/daf3047a-2a81-11e7-97c7-c8c160fc2b9d.png)
 
-/deaths  
+**/deaths**  
 ![image](https://cloud.githubusercontent.com/assets/12865379/25454641/12eeba9a-2a82-11e7-8338-6a58d923b6c5.png)
 
 ### Subcommand: /deaths monster [*name*]
@@ -91,7 +91,7 @@ If a player is specified, it displays a list of that player's recent deaths. If 
 Shows recent deaths by a specific monster or killer.
 
 #### Example:
-/deaths mob Lloyd  
+**/deaths mob Lloyd**  
 ![image](https://cloud.githubusercontent.com/assets/12865379/25454867/b690f1fe-2a82-11e7-8273-3d3aff9bbd16.png)
 
 ### Subcommand: /deaths user *name*
@@ -99,7 +99,7 @@ Shows recent deaths by a specific monster or killer.
 Shows recent deaths by all characters registered to a user.
 
 #### Example:
-/deaths user Dozzle  
+**/deaths user Dozzle**  
 ![image](https://cloud.githubusercontent.com/assets/12865379/25455263/fd89616c-2a83-11e7-8aee-510e74a4f9d8.png)
 
 ---
@@ -110,11 +110,11 @@ Shows recent deaths by all characters registered to a user.
 If a player is specified, it displays a list of the player's recent level ups. If no player is specified, it will show the recent level ups of all players registered in the database. 
 
 #### Example:
-/levels Nezune  
+**/levels Nezune**  
 ![image](https://cloud.githubusercontent.com/assets/12865379/25455727/b33c45c8-2a85-11e7-8761-04e1752f6377.png)
 
 
-/levels  
+**/levels**  
 ![image](https://cloud.githubusercontent.com/assets/12865379/25455708/a94045c4-2a85-11e7-81c2-295273c4b6ed.png)
 
 ### Subcommand: /levels user *name*
@@ -122,7 +122,7 @@ If a player is specified, it displays a list of the player's recent level ups. I
 Shows recent levels by all characters registered to a user.
 
 #### Example:
-/levels user Dozzle  
+**/levels user Dozzle**  
 ![image](https://cloud.githubusercontent.com/assets/12865379/25456010/86f80f64-2a86-11e7-9337-9258eb77e80d.png)
 
 ---
@@ -132,10 +132,10 @@ Shows recent levels by all characters registered to a user.
 Replies with the hitpoints, mana, capacity, total experience and experience to next level (at 0% progress) of a character with that level and vocation, or if a character's name was entered, it replies with its stats.
 
 #### Example
-/stats 543,elder druid  
+**/stats 543,elder druid**  
 ![image](https://cloud.githubusercontent.com/assets/12865379/25456403/b1c0814e-2a87-11e7-8925-acbd824bde67.png)
 	
-/stats Galarzaa Fidera  
+**/stats Galarzaa Fidera**  
 ![image](https://cloud.githubusercontent.com/assets/12865379/25456342/7813c88e-2a87-11e7-8e8b-b22be04c9efb.png)
 
 
@@ -148,7 +148,7 @@ This commands finds registered characters with the desired vocation and in the d
 Lists all characters of said vocation that are in share range with the character matching the name used.
 
 #### Example:
-/find ek,Pepyto  
+**/find ek,Pepyto**  
 ![image](https://cloud.githubusercontent.com/assets/12865379/25460463/77c59ebe-2a98-11e7-9756-6d783888bc56.png)
 
 **/find vocation,level**
@@ -157,7 +157,7 @@ Lists all characters of said vocation that can share with someone of said level.
 
 
 #### Example:
-/find sorcerer,120  
+**/find sorcerer,120**  
 ![image](https://cloud.githubusercontent.com/assets/12865379/25460511/b1030f4a-2a98-11e7-8238-911be2635f09.png)
 
 **/find vocation,minlevel,maxlevel**
@@ -165,7 +165,7 @@ Lists all characters of said vocation that can share with someone of said level.
 Lists all characters of said vocation with a level between the specified levels.
 
 #### Example:
-/find pally,220,260  
+**/find pally,220,260**  
 ![image](https://cloud.githubusercontent.com/assets/12865379/25460573/1e94e7b8-2a99-11e7-85f8-9b5068d81093.png)
 
 ---
@@ -176,10 +176,10 @@ Lists all characters of said vocation with a level between the specified levels.
 Replies with the cost of blessings for that level. For players over level 100, it will also display the cost of the Blessing of the Inquisition.
 
 #### Example:
-/bless 110  
+**/bless 110**  
 ![image](https://cloud.githubusercontent.com/assets/12865379/25456656/60a99376-2a88-11e7-8dff-0c915253b01a.png)
 
-/bless 90  
+**/bless 90**  
 ![image](https://cloud.githubusercontent.com/assets/12865379/25456667/65555360-2a88-11e7-9ff7-9e82c12a3958.png)
 
 ---
@@ -189,10 +189,10 @@ Replies with the cost of blessings for that level. For players over level 100, i
 Replies with information on a certain spell like level, vocation(s) required, level required, cost and NPCs that sell it. Information given is shorter unless it's used in the ask channel or private messages.
 
 #### Example:
-/spell ice strike  
+**/spell ice strike**  
 ![image](https://cloud.githubusercontent.com/assets/12865379/25456795/ccb9e534-2a88-11e7-9cf2-d49c77648137.png)
 
-/spell exevo gran mas vis  
+**/spell exevo gran mas vis**  
 ![image](https://cloud.githubusercontent.com/assets/12865379/25457018/a098ecce-2a89-11e7-85da-0ef2c64ef9ff.png)
 
 ---
@@ -203,10 +203,10 @@ Replies with information on a certain spell like level, vocation(s) required, le
 Displays information about a specific creature.
 
 #### Example:  
-/monster Demon **On a regular channel**  
+**/monster Demon** *On a regular channel*  
 ![image](https://cloud.githubusercontent.com/assets/12865379/25457099/f1d97b62-2a89-11e7-992d-7115e3f0d7a0.png)
 
-/monster Demon **On an ask channel or private message**  
+**/monster Demon** *On an ask channel or private message*  
 ![image](https://cloud.githubusercontent.com/assets/12865379/25457180/30f37aa0-2a8a-11e7-8d56-7000167a29bc.png)  
 (*The bottom of the image has been cropped*)
 
@@ -218,7 +218,7 @@ Displays information about a specific creature.
 Displays information about a house, including a picture of the a section of the map where it is located. It shows the current status of the house in the world the current discord server is tracking.
 
 #### Example:
-/house raven corner 2  
+**/house raven corner 2**  
 ![image](https://cloud.githubusercontent.com/assets/12865379/25457099/f1d97b62-2a89-11e7-992d-7115e3f0d7a0.png)
 
 ----
@@ -229,7 +229,7 @@ Displays information about a house, including a picture of the a section of the 
 Shows information about an achievement. Spoiler info is shown only on ask channels or private messages.
 
 #### Example:
-/achievement demonic barkeeper  
+**/achievement demonic barkeeper**  
 ![image](https://cloud.githubusercontent.com/assets/12865379/25457881/a50d2920-2a8c-11e7-8704-968808abdd14.png)
 
 ----
@@ -240,5 +240,5 @@ Shows information about an achievement. Spoiler info is shown only on ask channe
 Displays the time in CipSoft's (CET/CEST), Brazil's and Mexico's timezones, the time until server save and Rashid's current city.
 
 #### Example:
-/time  
+**/time**  
 ![image](https://cloud.githubusercontent.com/assets/12865379/25457387/f4874a3c-2a8a-11e7-8e25-98203135c530.png)
