@@ -1,4 +1,4 @@
-Note that command parameters surrounded by `[ ]` are optional.
+Command parameters are shown in italics, optional parameters are surrounded with `[ ]`
 
 ## /choose *option1 option2 ... optionN*
 
