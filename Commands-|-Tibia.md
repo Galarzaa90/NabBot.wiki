@@ -1,3 +1,5 @@
+Note that command parameters surrounded by `[ ]` are optional.
+
 ## /whois [*playerName/discordUser*]
 *Other aliases: /check, /player, /checkplayer, /char, /character*
 
