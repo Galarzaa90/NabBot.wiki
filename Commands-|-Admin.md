@@ -25,12 +25,21 @@ Welcome to **Server Name**! I'm **Nab Bot**, to learn more about my commands typ
 Start by telling me who is your Tibia character, say **/im *character_name*** so I can begin tracking your level ups and deaths!
 ****
 
-This message can only be edited globally in `config.py`, however, this message can be extended for a specific server by using the command.
+This message can only be edited globally in `config.py`, however, this message can be extended for a specific server by using the command. Using the command with no parameters shows the current welcome message.
 
 #### Example:
 After using and replying to confirmation messages of this command:  
 **/setmessage** `Please take a moment to read <#244288371248201728>`  
 `*Unidentified members will be kicked*`
 
-New members will be greeted with the following message.
+New members will be greeted with the following message:
 ![image](https://cloud.githubusercontent.com/assets/12865379/25539145/a5632518-2bfa-11e7-90eb-0ff7f719ff31.png)
+
+Note that you can use special formatting to show the current user's name, server name, etc.
+
+## /setchannel [*channelName*]
+
+By default, level up and death announcements are done on the server's default channel (usually called #general). However, if the server admin wants to change this channel to a different one, this command can be used. If the command is used with no parameter, it shows the currently set channel.
+
+When setting a new channel, the bot will check if it has permission to write in there. If at some point the channel becomes deleted or unavailable to the bot in some way, it will keep doing announcements in the default channel again.
+
