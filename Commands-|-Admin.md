@@ -6,5 +6,31 @@ If no serverName is specified, it check's the current server. If a server name i
 The command can't be used without a server name on private messages.
 
 #### Example:
-**/server**  
+**/diagnose**  
 ![image](https://cloud.githubusercontent.com/assets/12865379/25505914/d9069f64-2b58-11e7-819a-7886cc23d853.png)
+
+----
+
+## /setworld [*world*]
+
+Sets the tibia world this server will track. This lets users in this servers add their characters. If the command is used without a world, the bot will just say which world the server is currently tracking. If the command is used with a world, the bot will ask to confirm the change.
+
+----
+
+## /setmessage [*message*]
+
+Sets the welcome message new users get when joining a server. By default all members receive the following message: 
+****
+Welcome to **Server Name**! I'm **Nab Bot**, to learn more about my commands type `/help`  
+Start by telling me who is your Tibia character, say **/im *character_name*** so I can begin tracking your level ups and deaths!
+****
+
+This message can only be edited globally in `config.py`, however, this message can be extended for a specific server by using the command.
+
+#### Example:
+After using and replying to confirmation messages of this command:  
+**/setmessage** `Please take a moment to read <#244288371248201728>`  
+`*Unidentified members will be kicked*`
+
+New members will be greeted with the following message.
+![image](https://cloud.githubusercontent.com/assets/12865379/25539145/a5632518-2bfa-11e7-90eb-0ff7f719ff31.png)
