@@ -4,3 +4,6 @@
 If you get an error like this: `“python” is not recognized as an internal or external command, operable program or batch file.`, it can be due to one of these reasons:
 * Python is not installed. To install visit [Python.org](https://www.python.org/)
 * The python folder is not in the `PATH` enviroment variable. This is prompted when installing Python.
+
+### ___________ doesn't look well or doesn't work on mobile
+The Android and iOS versions of Discord are really behind the web or standalone client, so NabBot is focused on desktop users. If we limit ourselves to the mobile versions we would be slowing down the development of NabBot
