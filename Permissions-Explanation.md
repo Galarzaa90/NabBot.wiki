@@ -14,7 +14,7 @@ to work.
 Due to a Discord API limitation, the bot must be able to read message history in order to be able to know when a message has been reacted to in paginating commands.
 
 ## Manage Messages
-This permission lets the bot delete other people messages and reactions. This is used for the ask channel so the bot can remove commands that are not commands. This is also needed for command pagination so the bot can remove the user's reaction so they can react again easily.
+This permission lets the bot delete other people messages and reactions. This is used for the ask channel so the bot can remove messages that are not commands. This is also needed for command pagination so the bot can remove the user's reaction so they can react again easily.
 
 ## Embed Link
 Many commands feature Discord embeds. These are rich format replies that allow the use of masked links, thumbnails, time stamps, fields, etc. Denying this permission makes such commands stop working.
