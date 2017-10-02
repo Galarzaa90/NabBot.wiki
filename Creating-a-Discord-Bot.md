@@ -1,5 +1,5 @@
 ## Creating Application
-In order to run your own instance of **Nab Bot**, you need to create a new application. To do so, go to [this](https://discordapp.com/developers/applications/me) page, login when requires and click on create a new application.
+In order to run your own instance of **Nab Bot**, you need to create a new application. To do so, go to [this](https://discordapp.com/developers/applications/me) page, login when required and click on create a new application.
 
 In the next screen, you will be asked to fill some fields. Only the App Name field is necessary, although it is recommended to upload an app icon.
 
