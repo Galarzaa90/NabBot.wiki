@@ -218,8 +218,8 @@ Displays information about a specific creature.
 Displays information about a house, including a picture of the a section of the map where it is located. It shows the current status of the house in the world the current discord server is tracking.
 
 #### Example:
-**/house raven corner 2**  
-![image](https://cloud.githubusercontent.com/assets/12865379/25457099/f1d97b62-2a89-11e7-992d-7115e3f0d7a0.png)
+**/house darashia 8, flat 03**  
+![image](https://user-images.githubusercontent.com/12865379/32842320-0091f7de-c9da-11e7-9d43-dfeeced54dbe.png)
 
 ----
 
